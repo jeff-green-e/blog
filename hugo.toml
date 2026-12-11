@@ -1,0 +1,8 @@
+baseURL = 'https://jeff-green-e.github.io/'
+languageCode = 'en-us'
+title = 'Your blog title'
+theme = 'PaperMod'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
