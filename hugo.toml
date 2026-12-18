@@ -1,6 +1,6 @@
 baseURL = 'https://jeff-green-e.github.io/'
 languageCode = 'en-us'
-title = 'Your blog title'
+title = 'Identity in practice'
 theme = 'PaperMod'
 
 [caches]

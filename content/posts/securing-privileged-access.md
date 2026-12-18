@@ -19,7 +19,7 @@ The biggest gain comes from limiting where administrative access can be used. PI
 - **Just-in-time is not a security boundary by itself.** If activation accepts the MFA already completed at sign-in, whoever holds that session can usually activate too.
 - **Phishing-resistant MFA protects the sign-in, not the token issued afterward.** Info-stealers and malware on the admin's device go after the token.
 - **PIM matters when activation is harder than sign-in.** That means step-up authentication (a stronger sign-in than the one already in the session), a required device, or a second person's approval.
-- **Do not lead with "buy P2 for PIM".** PIM requires Entra ID P2 or Entra ID Governance licensing. Separate admin accounts, phishing-resistant MFA and device restriction come first, and Conditional Access (Entra’s sign-in policy engine) needs only P1.
+- **Don't start with PIM licensing.** PIM requires Entra ID P2 or Entra ID Governance licensing. Separate admin accounts, phishing-resistant MFA and device restriction come first, and Conditional Access (Entra’s sign-in policy engine) needs only P1.
 
 ## What each control stops
 
@@ -50,7 +50,7 @@ The first four steps need no P2 and deliver most of the protection.
 | 4 | Least-privilege roles in place of standing Global Administrator | None for built-in roles | Daily tasks are mapped to scoped roles |
 | 5 | PIM with step-up and approval, access reviews, risk-based Conditional Access | P2 (Governance, Suite or E7 also include PIM) | Top roles need a second person and a designated device |
 
-[Conditional Access requires P1](https://learn.microsoft.com/entra/identity/conditional-access/overview), and Microsoft 365 Business Premium includes it. Confirm whether separate admin accounts need their own licenses before quoting.
+[Conditional Access requires P1](https://learn.microsoft.com/entra/identity/conditional-access/overview), and Microsoft 365 Business Premium includes it. Check whether separate admin accounts need their own licenses.
 
 [PIM licensing](https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals) covers eligible and time-bound role holders, approvers and access reviewers. If it lapses, eligible assignments are removed and time-bound active assignments become permanent.
 
@@ -79,7 +79,7 @@ The tiers and durations are our recommendation. These [PIM behaviors](https://le
 
 Where one to three people hold admin access, independent PIM approval is often impractical, and a team of one has no independent approver, so the weight shifts to device restriction, a small set of standing roles and alerts.
 
-Without approval, PIM’s main security value comes from two things: a step-up that a stolen token cannot satisfy, and a rare event to alert on. Without both, it adds little. If the customer will not license P2, skip PIM and get the alert another way. Use a separate control plane account for those rare tasks, restrict it to admin devices, and alert on every sign-in to it.
+Without approval, PIM’s main security value comes from two things: a step-up that a stolen token cannot satisfy, and a rare event to alert on. Without both, it adds little. If P2 is not an option, skip PIM and get the alert another way. Use a separate control plane account for those rare tasks, restrict it to admin devices, and alert on every sign-in to it.
 
 | Role group | Assignment | Alert on |
 | --- | --- | --- |
