@@ -104,7 +104,7 @@ An [Intune device-only license does not support Conditional Access](https://lear
 
 A Cloud PC or Azure Virtual Desktop can provide isolation, but its security still depends partly on the device used to reach it, and neither removes the risk of a compromised endpoint. A second Windows profile, a separate browser profile, a local virtual machine or an allow-listed daily laptop does not provide the same isolation as a dedicated admin device, because each depends on the underlying host remaining secure.
 
-Enforce the restriction with Conditional Access, because a device that is only available will be skipped.
+Providing an admin device isn't enough, because admins will keep using their everyday laptop out of habit. Use Conditional Access to block admin sign-ins from any other device.
 
 1. Tag each admin device with an extension attribute.
 2. Block admin accounts on any device that lacks the tag, using a [device filter](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-condition-filters-for-devices).
