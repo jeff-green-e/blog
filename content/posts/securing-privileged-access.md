@@ -8,7 +8,7 @@ summary = 'Limiting where admins can sign in from often protects privileged acce
 showToc = true
 +++
 
-**Bottom line:** Limiting where admins can sign in from often provides more protection than PIM left at its default activation settings. Do that first, then use PIM, approval and alerts on the few roles that control everything else. Where independent approval is impractical, as in many small IT teams, rely more on alerts.
+**Bottom line:** Limiting where admins can sign in from often provides more protection than PIM left at its default activation settings. Start with restricting admin access to dedicated devices. Then use PIM with approval and alerts on the few roles that control everything else. Where independent approval isn't practical, as in many small IT teams, lean on alerts and keep standing role assignments to a minimum.
 
 ## Position
 
