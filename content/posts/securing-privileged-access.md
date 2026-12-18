@@ -1,7 +1,7 @@
 +++
 title = 'Securing privileged access: what actually adds value'
 date = 2026-12-18
-draft = true
+draft = false
 reviewed = 2026-12-18
 tags = ['Entra ID', 'PIM', 'Conditional Access', 'Privileged access']
 summary = 'Limiting where admins can sign in from often protects privileged access more than PIM at its default settings. What to do first, where PIM adds value, and what changes for small IT teams.'
