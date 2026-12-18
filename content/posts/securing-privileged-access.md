@@ -114,26 +114,6 @@ Enforce the restriction with Conditional Access, because a device that is only a
 
 Use Exclude filtered devices with an equals rule on the tag, so unregistered devices and devices without the attribute are still blocked. A not-equals rule in exclude mode would exempt unregistered devices from the block.
 
-## Customer conversations
-
-Say it this way: "PIM limits when a privilege is available. Device restriction limits where it can be used. You want the second one first."
-
-Ask these in every assessment:
-
-- [ ] Do admins use separate cloud-only accounts?
-- [ ] Can an admin account sign in from any device on the internet?
-- [ ] Is the admin device also used for mail and browsing?
-- [ ] What does activation require beyond the existing session?
-- [ ] Who approves Global Administrator activation, and do they ever decline?
-- [ ] How many people activate Global Administrator daily, and for which tasks?
-- [ ] Is there a Conditional Access policy for role use, not only activation?
-- [ ] Who is alerted when a break-glass account signs in?
-- [ ] Are role assignments made outside PIM alerted on, as well as activations?
-- [ ] Who is alerted when a TAP is created, and is Authentication Administrator scoped to an administrative unit?
-- [ ] Does any standing role, such as Application Administrator, let its holder escalate to a privileged role?
-
-Avoid claiming that PIM or phishing-resistant MFA stops token theft. Neither protects a session already running on a compromised device.
-
 ## References
 
 - [Configure Microsoft Entra role settings in PIM](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-change-default-settings)
