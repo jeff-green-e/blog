@@ -8,11 +8,13 @@ summary = 'Limiting where admins can sign in from often protects privileged acce
 showToc = true
 +++
 
+In many Microsoft Entra tenants, Privileged Identity Management (PIM) is the privileged access strategy: license it, make admins eligible for roles, and consider the problem handled. It's a useful tool, but at its default settings it protects less than most teams assume. This post covers what actually reduces the risk of a compromised admin account, where PIM earns its place, and what changes when your IT team is one to three people.
+
 **Bottom line:** Limiting where admins can sign in from often provides more protection than PIM left at its default activation settings. Start with restricting admin access to dedicated devices. Then use PIM with approval and alerts on the few roles that control everything else. Where independent approval isn't practical, as in many small IT teams, lean on alerts and keep standing role assignments to a minimum.
 
 ## Position
 
-In most Microsoft Entra tenants, Privileged Identity Management (PIM) is treated as the privileged access control. Admins are eligible for roles, activate them in the morning with the multifactor authentication (MFA) they completed at sign-in, and keep the role until the end of the day. That limits nights and weekends, but it says little about who can use an activated role or from where.
+In most Microsoft Entra tenants, PIM is treated as the privileged access control. Admins are eligible for roles, activate them in the morning with the multifactor authentication (MFA) they completed at sign-in, and keep the role until the end of the day. That limits nights and weekends, but it says little about who can use an activated role or from where.
 
 The biggest gain comes from limiting where administrative access can be used. PIM with default settings and all-day activation adds comparatively little, for the reasons below.
 

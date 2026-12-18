@@ -2,7 +2,65 @@ baseURL = 'https://jeff-green-e.github.io/'
 languageCode = 'en-us'
 title = 'Identity in practice'
 theme = 'PaperMod'
+pagerSize = 10
 
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[taxonomies]
+  tag = 'tags'
+
+[params]
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowShareButtons = false
+  disableSpecial1stPost = false
+
+  [params.homeInfoParams]
+    Title = 'Identity in practice'
+    Content = "Notes from the field on Microsoft identity and access: Entra ID, Conditional Access, privileged access, and the migrations that go with them. I'm Jeff, a solution architect who spends his days in this stuff. Opinions are my own."
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/jeff-green-e'
+
+  [params.label]
+    text = 'Identity in practice'
+
+[[menu.main]]
+  identifier = 'posts'
+  name = 'Posts'
+  pageRef = '/posts'
+  weight = 10
+
+[[menu.main]]
+  identifier = 'tags'
+  name = 'Tags'
+  pageRef = '/tags'
+  weight = 20
+
+[[menu.main]]
+  identifier = 'archives'
+  name = 'Archive'
+  pageRef = '/archives'
+  weight = 30
+
+[[menu.main]]
+  identifier = 'search'
+  name = 'Search'
+  pageRef = '/search'
+  weight = 40
+
+[[menu.main]]
+  identifier = 'about'
+  name = 'About'
+  pageRef = '/about'
+  weight = 50

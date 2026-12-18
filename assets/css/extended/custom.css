@@ -1,0 +1,43 @@
+/* Identity in practice: accent color and a little personality */
+:root {
+  --accent: #0b6e79;
+  --accent-soft: rgba(11, 110, 121, 0.08);
+}
+.dark {
+  --accent: #5fd0c8;
+  --accent-soft: rgba(95, 208, 200, 0.10);
+}
+
+/* thin accent bar across the top of every page */
+body::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), #2563eb);
+}
+
+/* site title and home intro */
+.logo a { color: var(--accent); font-weight: 700; letter-spacing: 0.01em; }
+.home-info .entry-header h1 { color: var(--accent); }
+.home-info .entry-content { font-size: 1.05rem; line-height: 1.6; }
+
+/* post list cards */
+.post-entry { border-left: 3px solid transparent; transition: border-color .15s, transform .15s; }
+.post-entry:hover { border-left-color: var(--accent); transform: none; }
+.entry-header h2 { color: var(--primary); }
+.post-entry:hover .entry-header h2 { color: var(--accent); }
+
+/* links, tags, quotes */
+.post-content a { color: var(--accent); box-shadow: none; border-bottom: 1px solid var(--accent); }
+.post-tags a { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.post-tags a:hover { background: var(--accent); color: var(--theme); }
+.post-content blockquote { border-inline-start: 3px solid var(--accent); background: var(--accent-soft); }
+
+/* tables: tinted header row so the comparison tables read well */
+.post-content table { border-collapse: collapse; }
+.post-content th { background: var(--accent-soft); color: var(--accent); }
+.post-content tbody tr:nth-child(even) { background: var(--accent-soft); }
+
+/* table of contents and headings */
+.toc { border-left: 3px solid var(--accent); }
+.post-content h2 { border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
