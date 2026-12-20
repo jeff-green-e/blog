@@ -8,20 +8,18 @@ summary = 'Limiting where admins can sign in from often protects privileged acce
 showToc = true
 +++
 
-In many Microsoft Entra tenants, Privileged Identity Management (PIM) is the privileged access strategy: license it, make admins eligible for roles, and consider the problem handled. It's a useful tool, but at its default settings it protects less than most teams assume. This post covers what actually reduces the risk of a compromised admin account, where PIM earns its place, and what changes when your part of a small IT team.
+In many Microsoft Entra tenants, Privileged Identity Management (PIM) is the privileged access strategy: license it, make admins eligible for roles, and consider the problem handled. It's a useful tool, but at its default settings it protects less than most teams assume. This post covers what actually reduces the risk of a compromised admin account, where PIM earns its place, and what changes when you're part of a small IT team.
 
 **Bottom line:** Limiting where admins can sign in from often provides more protection than PIM left at its default activation settings. Start with restricting admin access to dedicated devices. Then use PIM with approval and alerts on the few roles that control everything else. Small IT teams that can't get independent approval can still get most of the value from device restriction, a narrow set of standing roles, and alerts on every control plane activation.
 
 ## Position
 
-In most Microsoft Entra tenants, PIM is treated as the privileged access control. Admins are eligible for roles, activate them in the morning with the multifactor authentication (MFA) they completed at sign-in, and keep the role until the end of the day. That limits nights and weekends, but it says little about who can use an activated role or from where.
-
-The biggest gain comes from limiting where administrative access can be used. PIM with default settings and all-day activation adds comparatively little, for the reasons below.
+In practice, admins are eligible for roles, activate them in the morning with the multifactor authentication (MFA) they completed at sign-in, and keep the role until the end of the day. That limits nights and weekends, but it says little about who can use an activated role or from where.
 
 - **Just-in-time is not a security boundary by itself.** If activation accepts the MFA already completed at sign-in, whoever holds that session can usually activate too.
 - **Phishing-resistant MFA protects the sign-in, not the token issued afterward.** Info-stealers and malware on the admin's device go after the token.
 - **PIM matters when activation is harder than sign-in.** That means step-up authentication (a stronger sign-in than the one already in the session), a required device, or a second person's approval.
-- **Don't start with PIM licensing.** PIM requires Entra ID P2 or Entra ID Governance licensing. Separate admin accounts, phishing-resistant MFA and device restriction come first, and Conditional Access (Entra’s sign-in policy engine) needs only P1.
+- **Don't start with PIM licensing.** PIM requires Entra ID P2 or Entra ID Governance licensing. Separate admin accounts, phishing-resistant MFA and device restriction through Conditional Access (Entra’s sign-in policy engine) come first.
 
 ## What each control stops
 
@@ -79,7 +77,7 @@ The tiers and durations are our recommendation. These [PIM behaviors](https://le
 
 ## Small IT teams
 
-Where one to three people hold admin access, independent PIM approval is often impractical, and a team of one has no independent approver, so the weight shifts to device restriction, a small set of standing roles and alerts.
+Where one to three people hold admin access, independent PIM approval is often impractical, so the weight shifts to device restriction, a small set of standing roles and alerts.
 
 Without approval, PIM’s main security value comes from two things: a step-up that a stolen token cannot satisfy, and a rare event to alert on. Without both, it adds little. If P2 is not an option, skip PIM and get the alert another way. Use a separate control plane account for those rare tasks, restrict it to admin devices, and alert on every sign-in to it.
 
