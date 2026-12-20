@@ -1,7 +1,7 @@
 +++
 title = 'Should you consolidate Microsoft 365 tenants after a merger or acquisition?'
-date = 2026-12-18
-draft = true
+date = 2026-12-21
+draft = false
 reviewed = 2026-12-18
 tags = ['Microsoft 365', 'Entra ID', 'Tenant consolidation', 'Multitenant organization', 'Purview']
 summary = 'A framework for deciding between full tenant consolidation and a cross-tenant collaboration model after a merger or acquisition.'
