@@ -1,6 +1,6 @@
 +++
 title = 'Should you consolidate Microsoft 365 tenants after a merger or acquisition?'
-date = 2026-12-21
+date = 2026-12-20
 draft = false
 reviewed = 2026-12-18
 tags = ['Microsoft 365', 'Entra ID', 'Tenant consolidation', 'Multitenant organization', 'Purview']
