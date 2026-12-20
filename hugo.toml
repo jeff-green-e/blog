@@ -26,7 +26,7 @@ pagerSize = 10
 
   [params.homeInfoParams]
     Title = 'Identity in practice'
-    Content = "Notes from the field on Microsoft identity and access: Entra ID, Conditional Access, privileged access, and the migrations that go with them. I'm Jeff, a solution architect who spends his days in this stuff. Opinions are my own."
+    Content = "Notes from the field on Microsoft identity: Entra ID, Conditional Access, privileged access, identity governance, and the migrations that go with them. I'm Jeff, a solution architect who spends his days in this stuff. Opinions are my own."
 
   [[params.socialIcons]]
     name = 'github'
