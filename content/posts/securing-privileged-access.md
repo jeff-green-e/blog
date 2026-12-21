@@ -48,11 +48,11 @@ The first four steps need no P2 and deliver most of the protection.
 | 2 | Phishing-resistant MFA on admin accounts (for example, passkeys or security keys) | P1 to enforce with authentication strength | No weaker method satisfies an admin sign-in |
 | 3 | Admin access limited to designated devices | P1, plus Intune or hybrid join for the device signal | A sign-in from any other device is blocked |
 | 4 | Least-privilege roles in place of standing Global Administrator | None for built-in roles | Daily tasks are mapped to scoped roles |
-| 5 | PIM with step-up and approval, access reviews, risk-based Conditional Access | P2 (Governance, Suite or E7 also include PIM) | Top roles need a second person and a designated device |
+| 5 | PIM with step-up and approval, access reviews, risk-based Conditional Access | P2 or Entra ID Governance | Top roles need a second person and a designated device |
 
 [Conditional Access requires P1](https://learn.microsoft.com/entra/identity/conditional-access/overview), and Microsoft 365 Business Premium includes it. Check whether separate admin accounts need their own licenses.
 
-[PIM licensing](https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals) covers eligible and time-bound role holders, approvers and access reviewers. If it lapses, eligible assignments are removed and time-bound active assignments become permanent.
+P2 is included in Microsoft 365 E5, EMS E5 and the Defender Suite (formerly Microsoft 365 E5 Security). Entra ID Governance includes PIM too, and comes with the Entra Suite and Microsoft 365 E7. [PIM licensing](https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals) covers eligible and time-bound role holders, approvers and access reviewers. If it lapses, eligible assignments are removed and time-bound active assignments become permanent.
 
 P2 is still easy to justify when many people hold admin roles, when contractors need occasional access, or when auditors and insurers ask for just-in-time access. Risk-based Conditional Access may be a stronger reason to buy it than PIM.
 

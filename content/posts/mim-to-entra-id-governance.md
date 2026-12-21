@@ -91,10 +91,10 @@ Microsoft recommends a staged, scenario-by-scenario approach. This order front-l
 The license question shapes the design as much as the technology does. Three tiers matter:
 
 - **Entra ID P1** covers most of what replaces the MIM sync engine: HR inbound provisioning, API-driven inbound provisioning, provisioning to on-premises apps through the ECMA host, dynamic groups, SSPR with writeback and log export.
-- **Entra ID P2**, included in Microsoft 365 E5, adds PIM, basic access reviews and core entitlement management: access packages, multi-stage approval and separation of duties. Microsoft has said P2 keeps its current features but won't get new governance capabilities.
-- **Entra ID Governance** adds everything else: lifecycle workflows, custom extensions, auto-assignment policies, machine-learning review recommendations, inactive-only reviews and suggested access packages. E5 doesn't include it; E5 tenants buy the Governance Step Up for P2. Microsoft 365 E7 and the Entra Suite include it.
+- **Entra ID P2**, included in Microsoft 365 E5, EMS E5 and the Defender Suite (formerly Microsoft 365 E5 Security), adds PIM, basic access reviews and core entitlement management: access packages, multi-stage approval and separation of duties. Microsoft has said P2 keeps its current features but won't get new governance capabilities.
+- **Entra ID Governance** adds everything else: lifecycle workflows, custom extensions, auto-assignment policies, machine-learning review recommendations, inactive-only reviews and suggested access packages. None of the P2 bundles include it; tenants that already have P2 buy the Governance Step Up for P2. Microsoft 365 E7 and the Entra Suite include it.
 
-| What you're replacing | P1 | P2 or E5 | Governance |
+| What you're replacing | P1 | P2 | Governance |
 | --- | --- | --- | --- |
 | HR and API-driven inbound provisioning | Yes | Yes | Yes, with higher API limits |
 | Provisioning to on-premises apps (ECMA host) | Yes | Yes | Yes |
@@ -110,7 +110,7 @@ Guests have their own model: governance features used for guests are billed mont
 
 ## Log Analytics in place of Governance
 
-The biggest Governance-only gap for a MIM migration is lifecycle workflows. Many organizations with E5 can't justify a second per-user license just for joiner, mover and leaver automation, and they don't have to. HR inbound provisioning already handles the core lifecycle on P1: it creates the account, updates attributes on a transfer and disables the account when HR marks the worker as terminated. What lifecycle workflows add are the tasks around those events.
+The biggest Governance-only gap for a MIM migration is lifecycle workflows. Many organizations that already have P2 through E5 can't justify a second per-user license just for joiner, mover and leaver automation, and they don't have to. HR inbound provisioning already handles the core lifecycle on P1: it creates the account, updates attributes on a transfer and disables the account when HR marks the worker as terminated. What lifecycle workflows add are the tasks around those events.
 
 You can rebuild most of those tasks with P1 and Azure services:
 
